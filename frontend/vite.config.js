@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://abnormal-saddling-laurel.ngrok-free.dev",
+        target: "http://localhost:8000",
         changeOrigin: true,
         rewrite: (path) => path.replace(/^\/api/, ""),
         headers: { "ngrok-skip-browser-warning": "true" },

@@ -26,6 +26,8 @@ Phonema offers 6 preset phrases, plus any you add. You can hear each phrase befo
 
 Press the large **Start recording** button and say one of your phrases.
 
+<img width="512" height="233" alt="Home Page" src="https://github.com/user-attachments/assets/b51fb1b7-f6ea-4239-8a6f-02f71ed9ecdd" />
+
 ### 4. Choose what you meant
 
 Phonema shows its top three matches from your phrases. Tap the correct one to have it spoken aloud or displayed, or record again.
